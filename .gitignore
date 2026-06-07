@@ -1,5 +1,55 @@
+# Build outputs
 bin/
 obj/
-/packages/
+out/
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+project.lock.json
+project.assets.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.iml
 riderModule.iml
-/_ReSharper.Caches/
+
+# ReSharper
+_ReSharper.Caches/
+*.DotSettings.user
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code (if you ever use it)
+.vscode/
+
+# Visual Studio (just in case)
+.vs/
+
+# Blazor / ASP.NET specific
+wwwroot/lib/
+wwwroot/dist/
+
+# Node (if you add frontend tooling later)
+node_modules/
+
+# Publish output
+publish/
+*.publishproj
+
+# Temporary files
+*.tmp
+*.temp
